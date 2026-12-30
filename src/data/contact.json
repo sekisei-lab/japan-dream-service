@@ -2,15 +2,15 @@
   "label": "Contact",
   "title": "お問い合わせ",
   "message": "ご相談・お見積りは、下記の連絡先までお気軽にお問い合わせください。",
-  "phone": "+81 00-0000-0000",
-  "email": "info@japandreamservice.jp",
+  "phone": "+81 90 13620218",
+  "email": "401341834@qq.com",
   "chat": "可在正式版中接入",
-  "address": "",
-  "hours": "",
+  "address": "東京都中央区晴海2-2-42",
+  "hours": "24時間",
   "qrs": [
     {
-      "label": "WeChat　↑　",
-      "image": "images/contact/qr-1793088482180.png"
+      "label": "WeChat 　↑　",
+      "image": "images/contact/qr-1798595990330.png"
     },
     {
       "label": "WhatsApp",
@@ -18,7 +18,19 @@
     },
     {
       "label": "LINE　↑",
-      "image": "images/contact/qr-1793281081733.png"
+      "image": "images/contact/qr-1798596002940.png"
+    },
+    {
+      "label": "",
+      "image": ""
+    },
+    {
+      "label": "",
+      "image": ""
+    },
+    {
+      "label": "",
+      "image": ""
     }
   ]
 }
